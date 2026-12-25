@@ -3,7 +3,7 @@ name: Build and Deploy to GitHub Pages
 on:
   push:
     branches:
-      - master # Запускать на пуше в ветку master
+      - main
 
 jobs:
   build:
